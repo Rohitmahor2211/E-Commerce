@@ -88,6 +88,7 @@ nav{
     padding: 16px;
     background-color: white;
     border-radius: 50%;
+    cursor: pointer;
 }
 
 .count{
@@ -293,9 +294,7 @@ button{
 h1{
     font-size: 26px;
 }
-/* #categories button{
-    padding: 10px 30px;
-} */
+
 
 #cart1{
     display: flex;
@@ -386,7 +385,11 @@ h1{
 
 .brandimg{
     height: 80px;
+    object-fit: cover;
 }
+
+
+
 .brandimg:hover{
     transform: scale(1.05);
     transition: all 0.4s linear;
@@ -545,7 +548,11 @@ h1{
     background-size: cover;
 } 
 
-
+.sofacard:hover{
+    transform: translateY(-6px);
+    transition: all 0.2s linear;
+    box-shadow: 1px 2px 4px 2px gray;
+}
 
 .sofainfo{
     display: flex;
@@ -597,6 +604,7 @@ h1{
     /* border: 1px solid black; */
     display: flex;
     align-items: end;
+    gap: 4px;
 }
 
 .watchcard{
@@ -612,6 +620,11 @@ h1{
     /* background-color: red; */
 }
 
+.watchcard:hover{
+    transform: translateY(-6px);
+    transition: all 0.2s linear;
+    box-shadow: 1px 2px 4px 2px gray;
+}
 .like{
     font-size: 30px;
     padding: 10px 6px;
@@ -647,3 +660,11 @@ h1{
     bottom: 10px;
 }
 
+.cartbtn{
+    background-color: rgba(1, 1, 222, 0.905);
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 2px;
+    cursor: pointer;
+}

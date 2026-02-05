@@ -39,7 +39,7 @@ brands.forEach((brandItem) => {
   let branditem = document.createElement("div");
   branditem.classList.add("branditem");
   branditem.innerHTML = `
-          <img src="${brandItem.brandLogo}" alt="" class="brandimg">
+          <img src="${brandItem.brandLogo}" alt="" class="brandimg" >
           <p style="font-weight:600">${brandItem.brandName}</p>
       `;
 
